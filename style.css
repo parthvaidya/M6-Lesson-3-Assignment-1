@@ -1,0 +1,43 @@
+/* style.css */
+
+/* Section background like the image */
+#social-media{
+  background: #0f172a;
+}
+
+/* Heading style */
+.m-heading{
+  font-weight: 800;
+  margin-top: 12px;
+}
+
+/* Button cards */
+.media_link{
+  border: 2px solid #38bdf8;
+  border-radius: 12px;
+  padding: 18px 24px;
+  margin-right: 24px;
+  background: rgba(255, 255, 255, 0.05);
+  text-align: center;
+}
+
+/* Keep spacing like the screenshot */
+.row.pt-5{
+  gap: 24px;
+}
+
+/* Text inside the buttons */
+.media_link h3{
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Icons */
+.media_link i{
+  font-size: 28px;
+}
+
+/* Email button filled (already has bg-warning in HTML) */
+.media_link.bg-warning{
+  border: 2px solid #38bdf8;
+}
